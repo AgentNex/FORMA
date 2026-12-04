@@ -1,56 +1,45 @@
-# sv
+<div align="right"><a href="https://forma-ivory-seven.vercel.app"><strong>Live ↗</strong> forma-ivory-seven.vercel.app</a></div>
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+# FORMA
 
-## Creating a project
+**A design laboratory** — an interactive frontend showcase of components, spatial interfaces, data, typography and motion, built with SvelteKit, Svelte 5 and [ui-sdk](https://ui-sdk.dev).
 
-If you're seeing this, you've probably already done this step. Congrats!
+One continuous editorial page, six chapters:
 
-```sh
-# create a new project
-npx sv create my-app
-```
+1. **Component laboratory** — 20+ working primitives: tabs, select, menu, dialog, popover, tooltip, slider, calendar, command, tree, listbox, accordion, timeline and more.
+2. **Interaction playground** — drag-to-reorder layers, lasso selection, resizable panels, a draggable floating palette.
+3. **Spatial playground** — a zoomable, pannable artboard with movable, resizable, layered objects.
+4. **Data visualization** — original SVG line chart, bars, radial gauge, activity heatmap, sortable table and timeline.
+5. **Type & design system** — specimen, scale, palette, spacing, surfaces, states and a composition study.
+6. **Motion gallery** — entrances, hover behaviours, layer transitions, a pointer-reactive field, loaders and scroll parallax.
 
-To recreate this project with the same configuration:
+## Stack
 
-```sh
-# recreate this project
-npx sv@1.7.1 create --template minimal --types ts --no-install test-ui-sdk
-```
+- [SvelteKit 3](https://svelte.dev/docs/kit) + [Svelte 5](https://svelte.dev/docs/svelte) (runes)
+- TypeScript
+- [@ui-sdk/svelte](https://ui-sdk.dev) + `@ui-sdk/core` (headless primitives)
+- Hand-written CSS and inline SVG
+- No UI, icon, animation or charting libraries
 
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
+## Develop
 
 ```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
+npm install
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
 
-## Building
-
-To create a production version of your app:
+## Check & build
 
 ```sh
+npm run check
 npm run build
+npm run preview
 ```
 
-You can preview the production build with `npm run preview`.
+## Deploy
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+Deployed on [Vercel](https://vercel.com): <https://forma-ivory-seven.vercel.app>
+
+---
+
+Designed and built as a frontend design experiment. Paper, ink and one signal colour.
